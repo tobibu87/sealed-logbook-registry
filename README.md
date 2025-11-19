@@ -1,0 +1,1 @@
+# sealed-logbook-registry
